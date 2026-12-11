@@ -1,8 +1,6 @@
 # Лабораторная работа №2. Исследование параметров обучения робота-манипулятора (PPO / PandaPickCube)
 
-**Выполнил:** Усков М.В., группа ИДБ-23-13  
 **Среда моделирования:** MuJoCo (`PandaPickCube`), библиотека `RSL-RL`  
-**Базовый проект:** [novikov-denis/ap-physicalai-1](https://github.com/novikov-denis/ap-physicalai-1)
 
 ---
 
